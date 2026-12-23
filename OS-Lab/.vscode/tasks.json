@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Run Experiment 1", "type": "shell", "command": "bash exp1.sh", "problemMatcher": [] },
+    { "label": "Run Experiment 2", "type": "shell", "command": "bash exp2.sh", "problemMatcher": [] },
+    { "label": "Run Experiment 3", "type": "shell", "command": "bash exp3.sh", "problemMatcher": [] }
+  ]
+}
